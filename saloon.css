@@ -1,0 +1,38 @@
+.product-container{
+    display: flex;
+}
+
+
+body{
+    background-color: lightpink;
+}
+.product-box{
+    border: 5px solid black;
+    background: linear-gradient(to right, pink,purple);
+    border-radius: 30px;
+    border-style:dotted;
+    height: 250px;
+    width: 250px;
+    padding: 30px;
+    text-align: center;
+    color:black;
+    margin:30px;
+} 
+
+#button{
+    text-decoration: none;
+    background-color: aqua;
+    cursor: pointer;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+
+a{
+    text-decoration: none;
+    color:blueviolet;
+    
+}
+
+.container{
+    display: inline-block;
+}
