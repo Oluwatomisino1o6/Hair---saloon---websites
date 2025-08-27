@@ -4,13 +4,13 @@
 
 
 body{
-    background-color: lightpink;
+    background-color: rgb(232, 107, 125);
 }
 .product-box{
     border: 5px solid black;
     background: linear-gradient(to right, pink,purple);
     border-radius: 30px;
-    border-style:dotted;
+    border-style:double;
     height: 250px;
     width: 250px;
     padding: 30px;
@@ -21,7 +21,7 @@ body{
 
 #button{
     text-decoration: none;
-    background-color: aqua;
+    background-color: rgb(105, 224, 224);
     cursor: pointer;
     font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
 }
